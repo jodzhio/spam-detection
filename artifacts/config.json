@@ -1,0 +1,11 @@
+{
+    "model_name": "MultinomialNB",
+    "model_version": "1.0.0",
+    "threshold": 0.5,
+    "positive_class": 1,
+    "class_labels": {
+        "0": "ham",
+        "1": "spam"
+    },
+    "python_version": "3.14.9"
+}
