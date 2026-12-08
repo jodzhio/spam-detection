@@ -1,0 +1,6 @@
+services:
+  spam-detection:
+    build: .
+    container_name: spam-detection
+    ports:
+      - "8080:8080"
