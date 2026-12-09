@@ -2,7 +2,7 @@ from python:3.14-slim
 
 workdir /app
 
-copy requirements.txt .
+copy requirements/prod.txt requirements.txt
 
 run pip install --no-cache-dir -r requirements.txt
 
